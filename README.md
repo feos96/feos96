@@ -1,6 +1,6 @@
 #### 🤖 Linguagens e Tecnologias
 
-<div align="left">
+<p align="left">
   <img alt="Python" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
   <img alt="TensorFlow" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
   <img alt="Pandas" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
@@ -8,19 +8,18 @@
   <img alt="OpenCV" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" />
   <img alt="Power BI" height="32" width="32" src="https://img.icons8.com/?size=100&id=3sGOUDo9nJ4k&format=png&color=000000" />
   <img alt="Azure SQL" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img alt="Flask" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" />
-</div>
+  <img alt="Flask" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" />
+</p>
 
 ---
 
 <p align="center">
   <a href="https://github.com/feos96">
-    <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=feos96&theme=tokyonight" alt="Detalhes do perfil" />
-    <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=feos96&theme=tokyonight" alt="Linguagens por repositório" />
+    <img src="https://streak-stats.demolab.com/?user=feos96&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
   </a>
 </p>
 
-<div align="center">
+<p align="center">
   <a href="https://instagram.com/erricksousa" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
@@ -33,7 +32,7 @@
   <a href="https://x.com/fcoericksousa" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
-</div>
+</p>
 
 <p align="center">
   <picture>

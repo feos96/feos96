@@ -1,4 +1,4 @@
-#### 🤖 Linguagens e Tecnologias
+#### 🛠️ Linguagens e Tecnologias
 
 <p align="left">
   <img alt="Python" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
@@ -11,11 +11,12 @@
   <img alt="Flask" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" />
 </p>
 
----
+#### 📊 Estatísticas
 
 <p align="center">
   <a href="https://github.com/feos96">
-    <img src="https://streak-stats.demolab.com/?user=feos96&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=feos96&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&border_color=30363d&locale=pt-br" alt="Estatísticas do GitHub" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=feos96&layout=compact&custom_title=Tecnologias&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Linguagens mais usadas" />
   </a>
 </p>
 

@@ -8,15 +8,15 @@
   <img alt="OpenCV" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" />
   <img alt="Power BI" height="32" width="32" src="https://img.icons8.com/?size=100&id=3sGOUDo9nJ4k&format=png&color=000000" />
   <img alt="Azure SQL" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img alt="Flask" height="32" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original-wordmark.svg" />
+  <img alt="Flask" height="32" src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
 </p>
 
 ---
 
 <p align="center">
   <a href="https://github.com/feos96">
-    <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feos96&theme=tokyonight" alt="Estatísticas do GitHub" />
-    <img height="145" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=feos96&theme=tokyonight" alt="Linguagens por commits" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feos96&theme=tokyonight" alt="Estatísticas do GitHub" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=feos96&theme=tokyonight" alt="Linguagens por commits" />
   </a>
 </p>
 

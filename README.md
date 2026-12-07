@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://github.com/feos96">
     <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feos96&theme=tokyonight" alt="Estatísticas do GitHub" />
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=feos96&theme=tokyonight" alt="Linguagens por commits" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=feos96&theme=tokyonight" alt="Linguagens por repositório" />
   </a>
 </p>
 

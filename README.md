@@ -13,20 +13,12 @@
 
 ---
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="middle" align="center">
-      <a href="https://github.com/feos96">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=feos96&theme=tokyonight" alt="Detalhes do perfil" />
-      </a>
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <a href="https://github.com/feos96">
-        <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=feos96&theme=tokyonight" alt="Linguagens por repositório" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/feos96">
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feos96&theme=tokyonight" alt="Estatísticas do GitHub" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=feos96&theme=tokyonight" alt="Linguagens por repositório" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://instagram.com/erricksousa" target="_blank">

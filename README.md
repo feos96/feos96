@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/feos96">
-    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=feos96&theme=tokyonight&utcOffset=-3" alt="Horário produtivo" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feos96&theme=tokyonight" alt="Estatísticas do GitHub" />
     <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=feos96&theme=tokyonight" alt="Linguagens por commits" />
   </a>
 </p>
